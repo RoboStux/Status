@@ -24,12 +24,15 @@ GitHup's version, linking to [GitHup's changelog](https://githup.stux.group/chan
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 97.61% | 99.04% | 1431 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 335 ms |
-| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 76 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 509 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 508 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 514 ms |
+| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 97.61% | 99.04% | 1563 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 336 ms |
+| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 100.00% | 100.00% | 100.00% | 2372 ms |
+| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 100.00% | 100.00% | 100.00% | 2295 ms |
+| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 100.00% | 100.00% | 100.00% | 2355 ms |
+| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 81 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 511 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 510 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 483 ms |
 <!-- githup:end -->
 
 ## Monitors
