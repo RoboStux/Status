@@ -24,15 +24,15 @@ GitHup's version, linking to [GitHup's changelog](https://githup.stux.group/chan
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 100.00% | 99.48% | 1363 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 413 ms |
-| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 100.00% | 100.00% | 100.00% | 984 ms |
-| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 100.00% | 100.00% | 100.00% | 748 ms |
-| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 100.00% | 100.00% | 100.00% | 875 ms |
-| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 123 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 558 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 551 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 506 ms |
+| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 100.00% | 99.47% | 2180 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 403 ms |
+| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 100.00% | 100.00% | 100.00% | 1698 ms |
+| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 100.00% | 100.00% | 100.00% | 710 ms |
+| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 100.00% | 100.00% | 100.00% | 1245 ms |
+| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 131 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 597 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 592 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 485 ms |
 <!-- githup:end -->
 
 ## Monitors
