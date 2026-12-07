@@ -24,15 +24,15 @@ GitHup's version, linking to [GitHup's changelog](https://githup.stux.group/chan
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 82.60% | 96.29% | 98.90% | 1028 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 432 ms |
-| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 82.60% | 96.29% | 97.29% | 700 ms |
-| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 82.60% | 96.29% | 97.29% | 567 ms |
-| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 82.60% | 96.29% | 97.29% | 688 ms |
+| Web | [RoboStux Website](https://robo.st) | Up | 84.61% | 96.29% | 98.89% | 1007 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 408 ms |
+| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 84.61% | 96.29% | 97.43% | 749 ms |
+| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 84.61% | 96.29% | 97.43% | 637 ms |
+| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 84.61% | 96.29% | 97.43% | 794 ms |
 | Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 93 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 493 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 483 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 441 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 495 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 486 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 450 ms |
 <!-- githup:end -->
 
 ## Monitors
