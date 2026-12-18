@@ -37,7 +37,7 @@ incidents:
 # explicitly, so moving a monitor between groups keeps its history.
 groups:
   - name: Web
-    description: The RoboStux website, its media, the archived earlier sites and the GitHub Pages redirect.
+    description: The RoboStux website, its media and the GitHub Pages redirect.
     monitors:
       - name: RoboStux Website
         slug: website
@@ -48,21 +48,6 @@ groups:
         slug: cdn
         url: https://global.media.robo.st/logo.png
         description: The media CDN
-
-      - name: RoboStux Website v3
-        slug: website-v3
-        url: https://v3.robo.st
-        description: The 2025-2026 website, archived at v3.robo.st
-
-      - name: RoboStux Website v2
-        slug: website-v2
-        url: https://v2.robo.st
-        description: The 2020-2025 website, archived at v2.robo.st
-
-      - name: RoboStux Website v1
-        slug: website-v1
-        url: https://v1.robo.st
-        description: The 2018-2020 holding page, archived at v1.robo.st
 
       # A meta-refresh page, so it answers 200 itself rather than redirecting.
       - name: RoboStux GitHub Pages
@@ -98,3 +83,25 @@ groups:
         url: https://shard1.robo.st/health/fluxer
         expected: [200]
         description: The Fluxer bot's health (connected and ready)
+
+  # The earlier websites: still checked, but the section starts closed so they stay out of the way.
+  # GitHup has no way to hide a group entirely; a collapsed one opens itself only while one of its
+  # monitors is down or degraded. Slugs unchanged, so their history carries on.
+  - name: Archived
+    description: The earlier RoboStux websites, kept online as archives.
+    collapsed: true
+    monitors:
+      - name: RoboStux Website v3
+        slug: website-v3
+        url: https://v3.robo.st
+        description: The 2025-2026 website, archived at v3.robo.st
+
+      - name: RoboStux Website v2
+        slug: website-v2
+        url: https://v2.robo.st
+        description: The 2020-2025 website, archived at v2.robo.st
+
+      - name: RoboStux Website v1
+        slug: website-v1
+        url: https://v1.robo.st
+        description: The 2018-2020 holding page, archived at v1.robo.st
