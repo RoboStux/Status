@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.18
+
+### Changed
+
+- **The archived websites** (RoboStux Website v3, v2 and v1) moved from the Web group into a new **Archived** group, which starts closed on the page so they're still checked but out of the way. It opens itself while one of them is down or degraded. Their history carries on
+
 ## v26.11.28-1
 
 ### Added
