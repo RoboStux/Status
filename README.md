@@ -38,17 +38,18 @@ GitHup's version, linking to [GitHup's changelog](https://githup.stux.group/chan
 | ----- | ---------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | Web   | RoboStux Website       | `https://robo.st`                       | The public website                                                                                      |
 | Web   | RoboStux CDN           | `https://global.media.robo.st/logo.png` | The media CDN                                                                                           |
-| Web   | RoboStux Website v3    | `https://v3.robo.st`                    | The 2025-2026 website, archived                                                                         |
-| Web   | RoboStux Website v2    | `https://v2.robo.st`                    | The 2020-2025 website, archived                                                                         |
-| Web   | RoboStux Website v1    | `https://v1.robo.st`                    | The 2018-2020 holding page, archived                                                                    |
 | Web   | RoboStux GitHub Pages  | `https://robostux.github.io`            | The redirect to the GitHub organisation (a meta-refresh page that answers 200)                          |
 | Bot   | RoboStux Shard 1       | `https://shard1.robo.st/health/all`     | Every platform: 200 when every live one is connected and ready (Discord and Fluxer; Twitch coming soon) |
 | Bot   | RoboStux for Discord   | `https://shard1.robo.st/health/discord` | The Discord bot: 200 when it's connected and ready, 503 otherwise                                       |
 | Bot   | RoboStux for Fluxer    | `https://shard1.robo.st/health/fluxer`  | The Fluxer bot: 200 when it's connected and ready, 503 otherwise                                        |
+| Archived | RoboStux Website v3    | `https://v3.robo.st`                    | The 2025-2026 website, archived                                                                         |
+| Archived | RoboStux Website v2    | `https://v2.robo.st`                    | The 2020-2025 website, archived                                                                         |
+| Archived | RoboStux Website v1    | `https://v1.robo.st`                    | The 2018-2020 holding page, archived                                                                    |
 
 Every monitor counts any 200-399 answer as up, except RoboStux Shard 1 and RoboStux for Discord, where only a 200 counts. Answers
 slower than 15 seconds show as degraded. Monitors are configured in [`.githup.yml`](.githup.yml),
-in two groups that the status page shows as sections, each with a combined status.
+in three groups that the status page shows as sections, each with a combined status. The Archived group starts
+closed, and opens itself only while one of its monitors is down or degraded.
 
 ## How it's published
 
