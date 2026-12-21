@@ -24,15 +24,15 @@ GitHup's version, linking to [GitHup's changelog](https://githup.stux.group/chan
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 90.00% | 92.00% | 95.56% | 979 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 374 ms |
+| Web | [RoboStux Website](https://robo.st) | Up | 87.50% | 92.30% | 95.54% | 1060 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 459 ms |
 | Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 94 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 477 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 463 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 460 ms |
-| Archived | [RoboStux Website v3](https://v3.robo.st) | Up | 90.00% | 92.00% | 94.73% | 785 ms |
-| Archived | [RoboStux Website v2](https://v2.robo.st) | Up | 90.00% | 92.00% | 94.73% | 1475 ms |
-| Archived | [RoboStux Website v1](https://v1.robo.st) | Up | 90.00% | 92.00% | 94.73% | 716 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 492 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 481 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 478 ms |
+| Archived | [RoboStux Website v3](https://v3.robo.st) | Up | 87.50% | 92.30% | 94.82% | 833 ms |
+| Archived | [RoboStux Website v2](https://v2.robo.st) | Up | 87.50% | 92.30% | 94.82% | 2624 ms |
+| Archived | [RoboStux Website v1](https://v1.robo.st) | Up | 87.50% | 92.30% | 94.82% | 895 ms |
 <!-- githup:end -->
 
 ## Monitors
