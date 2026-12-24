@@ -1,42 +1,42 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798095750,
+ "updated": 1798111252,
  "name": "RoboStux Status",
- "status": "partial",
+ "status": "up",
  "monitors": [
   {
    "slug": "website",
    "name": "RoboStux Website",
    "url": "https://robo.st",
-   "status": "down",
-   "code": 403,
-   "ms": 151,
-   "checked_at": 1798095745,
+   "status": "up",
+   "code": 200,
+   "ms": 1317,
+   "checked_at": 1798111250,
    "last_change": {
-    "at": 1798094845,
-    "from": "up",
-    "to": "down"
+    "at": 1798111250,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 88.888,
-    "7d": 90.283,
-    "30d": 94.348,
+    "24h": 86.206,
+    "7d": 90.163,
+    "30d": 94.357,
     "90d": 98.194,
     "all": 98.194
    },
    "avg_ms": {
-    "24h": 966,
-    "7d": 1060,
+    "24h": 1003,
+    "7d": 1067,
     "30d": 1146,
     "90d": 1347,
     "all": 1347
    },
    "totals": {
-    "checks": 2492,
-    "available": 2447,
-    "ms_sum": 3295430,
-    "ms_n": 2447,
+    "checks": 2493,
+    "available": 2448,
+    "ms_sum": 3296747,
+    "ms_n": 2448,
     "first": 1790684163
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://global.media.robo.st/logo.png",
    "status": "up",
    "code": 200,
-   "ms": 299,
-   "checked_at": 1798095745,
+   "ms": 583,
+   "checked_at": 1798111250,
    "last_change": {
     "at": 1790684163,
     "from": null,
@@ -62,17 +62,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 384,
-    "7d": 393,
+    "24h": 392,
+    "7d": 395,
     "30d": 405,
     "90d": 488,
     "all": 488
    },
    "totals": {
-    "checks": 2492,
-    "available": 2492,
-    "ms_sum": 1215192,
-    "ms_n": 2492,
+    "checks": 2493,
+    "available": 2493,
+    "ms_sum": 1215775,
+    "ms_n": 2493,
     "first": 1790684163
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://robostux.github.io",
    "status": "up",
    "code": 200,
-   "ms": 16,
-   "checked_at": 1798095745,
+   "ms": 175,
+   "checked_at": 1798111250,
    "last_change": {
     "at": 1794058915,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 88,
+    "24h": 92,
     "7d": 96,
-    "30d": 100,
+    "30d": 101,
     "90d": 105,
     "all": 105
    },
    "totals": {
-    "checks": 1099,
-    "available": 1099,
-    "ms_sum": 115477,
-    "ms_n": 1099,
+    "checks": 1100,
+    "available": 1100,
+    "ms_sum": 115652,
+    "ms_n": 1100,
     "first": 1794058915
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://shard1.robo.st/health/all",
    "status": "up",
    "code": 200,
-   "ms": 280,
-   "checked_at": 1798095745,
+   "ms": 640,
+   "checked_at": 1798111250,
    "last_change": {
     "at": 1790684163,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 520,
-    "7d": 518,
+    "24h": 519,
+    "7d": 519,
     "30d": 526,
     "90d": 573,
     "all": 573
    },
    "totals": {
-    "checks": 2492,
-    "available": 2492,
-    "ms_sum": 1427187,
-    "ms_n": 2492,
+    "checks": 2493,
+    "available": 2493,
+    "ms_sum": 1427827,
+    "ms_n": 2493,
     "first": 1790684163
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://shard1.robo.st/health/discord",
    "status": "up",
    "code": 200,
-   "ms": 266,
-   "checked_at": 1798095745,
+   "ms": 631,
+   "checked_at": 1798111250,
    "last_change": {
     "at": 1790684163,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 510,
-    "7d": 508,
+    "24h": 509,
+    "7d": 509,
     "30d": 517,
     "90d": 571,
     "all": 571
    },
    "totals": {
-    "checks": 2492,
-    "available": 2492,
-    "ms_sum": 1422027,
-    "ms_n": 2492,
+    "checks": 2493,
+    "available": 2493,
+    "ms_sum": 1422658,
+    "ms_n": 2493,
     "first": 1790684163
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://shard1.robo.st/health/fluxer",
    "status": "up",
    "code": 200,
-   "ms": 266,
-   "checked_at": 1798095745,
+   "ms": 622,
+   "checked_at": 1798111250,
    "last_change": {
     "at": 1795880165,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 507,
-    "7d": 494,
+    "24h": 505,
+    "7d": 496,
     "30d": 484,
     "90d": 484,
     "all": 484
    },
    "totals": {
-    "checks": 545,
-    "available": 545,
-    "ms_sum": 263890,
-    "ms_n": 545,
+    "checks": 546,
+    "available": 546,
+    "ms_sum": 264512,
+    "ms_n": 546,
     "first": 1795880165
    },
    "incident": null
@@ -225,34 +225,34 @@
    "slug": "website-v3",
    "name": "RoboStux Website v3",
    "url": "https://v3.robo.st",
-   "status": "down",
-   "code": 403,
-   "ms": 282,
-   "checked_at": 1798095745,
+   "status": "up",
+   "code": 200,
+   "ms": 1097,
+   "checked_at": 1798111250,
    "last_change": {
-    "at": 1798094845,
-    "from": "up",
-    "to": "down"
+    "at": 1798111250,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 88.888,
-    "7d": 90.283,
-    "30d": 93.345,
-    "90d": 93.345,
-    "all": 93.345
+    "24h": 86.206,
+    "7d": 90.163,
+    "30d": 93.357,
+    "90d": 93.357,
+    "all": 93.357
    },
    "avg_ms": {
-    "24h": 810,
-    "7d": 857,
-    "30d": 878,
-    "90d": 878,
-    "all": 878
+    "24h": 840,
+    "7d": 865,
+    "30d": 879,
+    "90d": 879,
+    "all": 879
    },
    "totals": {
-    "checks": 541,
-    "available": 505,
-    "ms_sum": 443626,
-    "ms_n": 505,
+    "checks": 542,
+    "available": 506,
+    "ms_sum": 444723,
+    "ms_n": 506,
     "first": 1795887023
    },
    "incident": null
@@ -261,34 +261,34 @@
    "slug": "website-v2",
    "name": "RoboStux Website v2",
    "url": "https://v2.robo.st",
-   "status": "down",
-   "code": 403,
-   "ms": 144,
-   "checked_at": 1798095745,
+   "status": "up",
+   "code": 200,
+   "ms": 709,
+   "checked_at": 1798111250,
    "last_change": {
-    "at": 1798094845,
-    "from": "up",
-    "to": "down"
+    "at": 1798111250,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 88.888,
-    "7d": 90.283,
-    "30d": 93.345,
-    "90d": 93.345,
-    "all": 93.345
+    "24h": 86.206,
+    "7d": 90.163,
+    "30d": 93.357,
+    "90d": 93.357,
+    "all": 93.357
    },
    "avg_ms": {
-    "24h": 1677,
-    "7d": 1414,
-    "30d": 1025,
-    "90d": 1025,
-    "all": 1025
+    "24h": 1993,
+    "7d": 1429,
+    "30d": 1024,
+    "90d": 1024,
+    "all": 1024
    },
    "totals": {
-    "checks": 541,
-    "available": 505,
-    "ms_sum": 517499,
-    "ms_n": 505,
+    "checks": 542,
+    "available": 506,
+    "ms_sum": 518208,
+    "ms_n": 506,
     "first": 1795887023
    },
    "incident": null
@@ -297,34 +297,34 @@
    "slug": "website-v1",
    "name": "RoboStux Website v1",
    "url": "https://v1.robo.st",
-   "status": "down",
-   "code": 403,
-   "ms": 130,
-   "checked_at": 1798095745,
+   "status": "up",
+   "code": 200,
+   "ms": 931,
+   "checked_at": 1798111250,
    "last_change": {
-    "at": 1798094845,
-    "from": "up",
-    "to": "down"
+    "at": 1798111250,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 88.888,
-    "7d": 90.283,
-    "30d": 93.345,
-    "90d": 93.345,
-    "all": 93.345
+    "24h": 86.206,
+    "7d": 90.163,
+    "30d": 93.357,
+    "90d": 93.357,
+    "all": 93.357
    },
    "avg_ms": {
-    "24h": 1092,
-    "7d": 852,
+    "24h": 837,
+    "7d": 858,
     "30d": 867,
     "90d": 867,
     "all": 867
    },
    "totals": {
-    "checks": 541,
-    "available": 505,
-    "ms_sum": 437855,
-    "ms_n": 505,
+    "checks": 542,
+    "available": 506,
+    "ms_sum": 438786,
+    "ms_n": 506,
     "first": 1795887023
    },
    "incident": null
@@ -332,7 +332,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 36,
-  "every": 2402
+  "checks": 29,
+  "every": 2591
  }
 }
